@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: ReferenceImageLibrary
+  m_EditorClassIdentifier: 
+  m_GuidLow: 4869213689647627156
+  m_GuidHigh: 15360237743203200407
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 5056633616017719453
+      m_GuidHigh: 5089011011301900445
+    m_SerializedTextureGuid:
+      m_GuidLow: 1045991538876890638
+      m_GuidHigh: 14828383321295996520
+    m_Size: {x: 0.1, y: 0.1310673}
+    m_SpecifySize: 1
+    m_Name: monas 1
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5165719155575067670
+      m_GuidHigh: 14323330137791396251
+    m_SerializedTextureGuid:
+      m_GuidLow: 13399550528962799836
+      m_GuidHigh: 10137375631223217465
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: tugu jogja 1
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5500623626534785291
+      m_GuidHigh: 7359723715181010075
+    m_SerializedTextureGuid:
+      m_GuidLow: 7873572951569550847
+      m_GuidHigh: 8664409711993912440
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: candi siwa prambanan 1
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4753323054726203582
+      m_GuidHigh: 9481508908959277961
+    m_SerializedTextureGuid:
+      m_GuidLow: 13444612562579579967
+      m_GuidHigh: 17023989795499947336
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: Suro&Boyo 1
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5079222458064277368
+      m_GuidHigh: 567120399470614439
+    m_SerializedTextureGuid:
+      m_GuidLow: 2685294695171409487
+      m_GuidHigh: 7506639055041876472
+    m_Size: {x: 0, y: 0}
+    m_SpecifySize: 0
+    m_Name: candi borobudur 1
+    m_Texture: {fileID: 0}
