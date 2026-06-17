@@ -10,15 +10,15 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: -8679921383154817045, guid: 5262aba9e36080b47a0ebeededce5fc2, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0
+      value: 6.2718096
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5262aba9e36080b47a0ebeededce5fc2, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.94996506
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5262aba9e36080b47a0ebeededce5fc2, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 0
+      value: -0.7510694
       objectReference: {fileID: 0}
     - target: {fileID: -8679921383154817045, guid: 5262aba9e36080b47a0ebeededce5fc2, type: 3}
       propertyPath: m_LocalRotation.w
@@ -52,6 +52,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: candi siwa prambanan
       objectReference: {fileID: 0}
+    - target: {fileID: 2464032485589455774, guid: 5262aba9e36080b47a0ebeededce5fc2, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 31321ba15b8f8eb4c954353edc038b1d, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
